@@ -31,6 +31,8 @@ minutes; no command line, no API token, no settings.
 
 1. Open the [installation link](https://developer.atlassian.com/console/install/7e48a9b3-f2d8-4c33-92a1-af79274e99c9?signature=AYABeHJ%2BN3T%2Bf%2FkQyBWB0SHon6kAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBnIsX33Amt6hRnvpOqroWxgAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDIQpWBYWexTNS%2Bn%2FxgIBEIA7KZgIwKd84IfE9pRQoquVD4JQB4KDJcmgBXs1DDIz6FUQDSjNn9mptiVG5XlnGH1WknHEwywwu0B1xvUAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEfK5HcmVrYiIriQq%2B0HyniAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMzefAAcaEbWNP8%2BsnAgEQgDudDeQDAENZtjdLidAVy4OYBuo08oO4ydoaWbyxb9pW27qVHXhX9Al5Qyv5X6dHgGE0HurMAEQNjdG9yQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAY3gjJgaqs6OK3Kg1FXUwhcAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAwWe4eAR1Bd2f%2FyX9ACARCAO9Fb%2BoiWKiX8PFKYBkCse2xDOU1DJGe13MvQu463DOg%2FcxzNkH7I3mk%2B35KRfgfCJpt5jRS8vs3pudjzAgAAAAAMAAAQAAAAAAAAAAAAAAAAAPaLLvBNBpv2bAogZ8vZxBH%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADJMSG8S%2BToW68aZY85ftJCVVg8bjD0l5YMs2IJNs6BEbJzieuE48LINIPKoIwCLeHEX1Pnkrt8LEgx4R%2FZRtfLinCs%3D&product=jira&product=confluence) and click **Get app**. Choose your site, tick **Confluence** under the additional
    Atlassian apps, review the permissions and click **Install**. Jira and Confluence are connected in this one step.
+   - If the dialog says "Installation failed", look in Jira under **Apps → Fair Copy** before you try again: the
+     app may already be installed and working. An outside tester saw this on 6 Dec 2026; only the status line was wrong.
 2. In Jira open the sidebar → **Apps → Fair Copy**. This works even on a site with no project.
 3. Optional, for the MCP tools: admin.atlassian.com → **Apps → Sites →** your site **→ Connected apps → Fair Copy →
    View app details → Details** tab → **TOOLS → Enable tools → Enable**.
@@ -64,6 +66,8 @@ was done from the link on the same site on 12 Nov 2026.
    Evidence table, row CLM-18, delete the words ", then changed" (or type a sentence anywhere). **Update**. The panel
    says **Seal broken** and names "Evidence · Case CLM-18 · State at signing", the sealed value "Passed, then
    changed", the value found "Passed" and who edited the page.
+   - Before you look at the panel, check that Confluence shows the page as updated. Confluence's own "We're having
+     trouble connecting right now" can leave the edit unsaved; if you saw it, click **Update** again.
 7. **Restore the page from the sealed record**: Seal intact again. **Records → Verify seals**: "Seals intact.
    2 records checked."
 8. Clean up: in the ClaimPoint project, **Space settings → Apps → Fair Copy → Remove sample data**. You can load the
