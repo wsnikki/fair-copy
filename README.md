@@ -33,7 +33,7 @@ minutes; no command line, no API token, no settings.
    Atlassian apps, review the permissions and click **Install**. Jira and Confluence are connected in this one step.
    - If the dialog says "Installation failed", look in Jira under **Apps → Fair Copy** before you try again: the
      app may already be installed and working. An outside tester saw this on 6 Dec 2026; only the status line was wrong.
-2. In Jira open the sidebar → **Apps → Fair Copy**. This works even on a site with no project. The first open on a new site can say "Opening…" for up to half a minute; wait, every later open is quick.
+2. In Jira open the sidebar → **Apps → Fair Copy**. This works even on a site with no project. The first open on a new site can say "Opening…" for up to a minute; wait, every later open is quick.
 3. Optional, for the MCP tools: admin.atlassian.com → **Apps → Sites →** your site **→ Connected apps → Fair Copy →
    View app details → Details** tab → **TOOLS → Enable tools → Enable**.
 4. Only if you did not tick Confluence in step 1 (Jira is required, Confluence is optional): on the same page,
